@@ -1,0 +1,4 @@
+asset,total_events,low,medium,high,allow,deny,review,potential_fp_candidates
+LAB-01,8,2,3,3,1,2,5,0
+LAB-02,10,6,0,4,5,1,4,3
+LAB-03,6,2,1,3,1,2,3,0

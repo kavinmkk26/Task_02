@@ -1,0 +1,25 @@
+event_id,asset,service,severity,event_type,decision,review_flag,analyst_note
+EVENT-0003,LAB-01,Consultation,high,configuration_change,deny,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0014,LAB-01,Consultation,high,login,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0016,LAB-01,Installation,low,configuration_change,deny,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0017,LAB-01,Consultation,high,access_denied,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0019,LAB-01,Consultation,medium,configuration_change,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0021,LAB-01,Consultation,low,access_denied,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0023,LAB-01,Consultation,medium,configuration_change,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0024,LAB-01,Installation,medium,access_denied,allow,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0001,LAB-02,Installation,low,access_denied,allow,Potential false-positive candidate - verify context,Low-severity event marked allow; insufficient evidence to confirm false positive.
+EVENT-0002,LAB-02,Installation,low,access_denied,deny,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0004,LAB-02,Consultation,high,login,allow,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0009,LAB-02,Repair,low,access_denied,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0010,LAB-02,Installation,low,configuration_change,allow,Potential false-positive candidate - verify context,Low-severity event marked allow; insufficient evidence to confirm false positive.
+EVENT-0013,LAB-02,Repair,high,access_denied,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0015,LAB-02,Consultation,low,configuration_change,allow,Potential false-positive candidate - verify context,Low-severity event marked allow; insufficient evidence to confirm false positive.
+EVENT-0018,LAB-02,Installation,low,login,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0020,LAB-02,Repair,high,login,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0022,LAB-02,Installation,high,configuration_change,allow,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0005,LAB-03,Repair,high,login,deny,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0006,LAB-03,Installation,low,configuration_change,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0007,LAB-03,Repair,medium,configuration_change,allow,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0008,LAB-03,Installation,high,configuration_change,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0011,LAB-03,Repair,low,access_denied,deny,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
+EVENT-0012,LAB-03,Repair,high,configuration_change,review,No automatic false-positive flag,"Retain for review according to severity, event type and decision."
